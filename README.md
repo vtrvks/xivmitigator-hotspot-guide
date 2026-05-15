@@ -69,6 +69,8 @@ iface enp0s3 inet static
 
 auto enp0s8
 iface enp0s8 inet dhcp
+    post-up ip route replace default via
+10.0.3.2 dev enp0s8 metric 200
 ```
 
 **What to substitute:**
